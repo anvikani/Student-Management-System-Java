@@ -28,4 +28,3 @@ The project demonstrates basic Object-Oriented Programming concepts and menu-dri
 ## Purpose of the Project
 This project is created for learning and practice of Java fundamentals and OOP concepts.
 
-## A
